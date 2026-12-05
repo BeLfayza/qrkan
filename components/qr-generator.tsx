@@ -102,7 +102,6 @@ export default function QRGenerator() {
       </nav>
 
       <section className="hero">
-        <h1>QR-kan <span>dlu le</span></h1>
         <p>Generate clean, customizable QR codes for links, text, Wi-Fi and email.</p>
       </section>
 
